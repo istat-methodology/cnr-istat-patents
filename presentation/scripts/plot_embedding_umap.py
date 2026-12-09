@@ -32,8 +32,14 @@ def main():
     )
     parser.add_argument(
         "--assignments", type=Path,
-        default=(REPO_ROOT / "paper" / "outputs" / "paper-2026-11"
-                 / "assignments" / "full__pat-specter.parquet"),
+        default=(
+                    REPO_ROOT
+                    / "analysis"
+                    / "results"
+                    / "run_20261118T132255Z"
+                    / "assignments"
+                    / "full__pat-specter.parquet"
+                    ),
         help="Full-corpus, reference-seed assignments from paper-2026-11.",
     )
     parser.add_argument(
